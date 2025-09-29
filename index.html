@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenPulse – Tree Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🌱 GreenPulse</h1>
+    <p>Track. Nurture. Celebrate your trees.</p>
+  </header>
+
+  <section id="log-tree">
+    <h2>Log a New Tree</h2>
+    <form id="treeForm">
+      <input type="text" name="user" placeholder="Your Name" required />
+      <input type="text" name="nickname" placeholder="Tree Nickname" required />
+      <input type="text" name="species" placeholder="Species" required />
+      <input type="date" name="date" required />
+      <input type="text" name="location" placeholder="Location" required />
+      <input type="file" name="photo" accept="image/*" />
+      <button type="submit">Log Tree</button>
+    </form>
+  </section>
+
+  <section id="grove">
+    <h2>My Grove</h2>
+    <div id="treeList"></div>
+  </section>
+
+  <section id="map-section">
+    <h2>Community Grove Map</h2>
+    <div id="map"></div>
+  </section>
+
+  <section id="badges">
+    <h2>Eco Achievements</h2>
+    <div id="badgeList"></div>
+  </section>
+
+  <section id="leaderboard">
+    <h2>Leaderboard</h2>
+    <div id="leaderboardList"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
